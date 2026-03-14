@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.env
+REGRAS_MESTRE.md/odigo-de-honra-rpg.env
+.git
